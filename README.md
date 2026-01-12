@@ -1,4 +1,4 @@
-## Hi there 👋
+<a target="_blank" href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=500&width=435&lines=Assalamu alaikum....;I+Am+Joy" alt="Typing SVG" /></a>
 
 <!--
 **Mdsanjidhossain/Mdsanjidhossain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
